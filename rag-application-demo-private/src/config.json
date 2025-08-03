@@ -1,0 +1,107 @@
+{
+  "expertqa":
+	{
+		"vector_db": "qdrant", 
+		"embedding_model": "BAAI/llm-embedder", 
+		"reranking_model": "BAAI/bge-reranker-base", 
+		"repacking_strategy": "reverse", 
+		"summarization_model": "facebook/bart-large-cnn", 
+		"generator_model": "deepseek-r1-distill-llama-70b",
+        "temperature": 0.3, 
+        "max_tokens": 512, 
+        "template": "long_context_template",
+        "questions": ["How would you promote dignity and respect in care?", "What is GIS?", "What is cartesian dualism?", "How do I separate gold?", "Which laws are applicable on counterfeit law?", "What is the best diet for general longevity?", "Who were the Situationists?", "Do cavities have a genetic cause?", "What is an evacuation plan?", "What is alcohol withdrawal syndrome?"]
+	},
+ "hotpotqa":
+	{
+		"vector_db": "milvus", 
+		"embedding_model": "BAAI/llm-embedder", 
+		"reranking_model": "BAAI/bge-reranker-base", 
+		"repacking_strategy": "reverse", 
+		"summarization_model": "facebook/bart-large-cnn", 
+		"generator_model": "llama-3.3-70b-versatile",
+        "temperature": 0.3, 
+        "max_tokens": 512, 
+        "template": "short_context_template",
+        "questions": ["Are John Tardy and Stza from the same country?", "What is the name of one the Italian Navy's new warship?", "Eddie Jemison had a role in the television series 'IZombie', which premiered on what date?", "What three categories does income get levied under the Parliament of Australia's tax code?", "Telos was an album by a band who formed in what city?", "To what team was the 2014 NBA Rookie of the Year traded in October 2016?","Who was born first Dame Zara Kate Bate or Harold Edward Holt?", "What company produced both The Little Mermaid and The Strongest Man in the World?", "Finity's End was written by which American writer?", "Were Jeff Martin and Kyle Patrick both in The Click Five?"]
+	},
+"msmarco":
+	{
+		"vector_db": "qdrant", 
+		"embedding_model": "BAAI/llm-embedder", 
+		"reranking_model": "BAAI/bge-reranker-base", 
+		"repacking_strategy": "reverse", 
+		"summarization_model": "t5-large", 
+		"generator_model": "llama-3.3-70b-versatile",
+        "temperature": 0.3, 
+        "max_tokens": 512, 
+        "template": "long_context_template",
+        "questions": ["what is a iron transfusion?", "what is glide ratio?", "where is deerfield beach florida located?", "what is skin rejuvenation?", "what is coral calcium?", "what does TCB stand for?", "what are simmental cattle known for ?", "what is wql query ?", "what is iron oxide ?", "best food for rheumatoid arthritis ?", "New James Bond Movie ?", "What does the term chiasma refer ?", "What is the average meal price paris ?"]
+	},
+"hagrid":
+	{
+		"vector_db": "qdrant", 
+		"embedding_model": "BAAI/llm-embedder", 
+		"reranking_model": "BAAI/bge-reranker-base", 
+		"repacking_strategy": "reverse", 
+		"summarization_model": "t5-large", 
+		"generator_model": "llama-3.3-70b-versatile",
+        "temperature": 0.3, 
+        "max_tokens": 512, 
+        "template": "short_context_template",
+        "questions": ["When was the Silverstone Circuit built?", "How large is Antarctica by area?", "Who founded the American Motors Corporation?", "What is the Commonwealth of Nations?", "Who first identified blood types?", "Who is mayor of Toronto?", "Where was Donald Malcolm Campbell born?", "What is the biggest land mammal?", "When did the Smilodon live?"]
+	},
+  "delucionqa":
+  {
+    "vector_db": "faiss", 
+    "embedding_model": "BAAI/llm-embedder", 
+    "reranking_model": "BAAI/bge-reranker-large", 
+    "repacking_strategy": "forward", 
+    "summarization_model": "facebook/bart-large-cnn", 
+    "generator_model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+    "temperature": 0.1, 
+    "max_tokens": 512, 
+    "template": "long_context_template",
+    "questions": ["What if I fail to latch the tailgate properly?", "What happens if I accidentally push the SOS Call button?", "What may cause erratic or noisy performance of the radio?", "how to calculate the gross trailer weight?", "What can the ASIST button do?", "What does the Door Off Mirror Kit do?"]
+  },
+  "covidqa":
+  {
+    "vector_db": "faiss", 
+    "embedding_model": "BAAI/llm-embedder", 
+    "reranking_model": "BAAI/bge-reranker-large", 
+    "repacking_strategy": "reverse", 
+    "summarization_model": "facebook/bart-large-cnn", 
+    "generator_model": "deepseek-r1-distill-llama-70b",
+    "temperature": 0.1, 
+    "max_tokens": 512, 
+    "template": "long_context_template",
+    "questions": ["How many people did SARS-CoV infect?", "What contributed to a large part of mammalian genomic sequence?", "What is severe MARS noted for?", "What is an example of anti-viral defense in bats?", "What has been the application of phage display technology?", "Is there an Influenza vaccine?", "What does LAIV rely on?", "What was the main finding in the study?", "How does COVID19 get spread?", "What is neo-virology?"]
+  },
+  "emanual":
+  {
+    "vector_db": "faiss", 
+    "embedding_model": "BAAI/llm-embedder", 
+    "reranking_model": "BAAI/bge-reranker-large", 
+    "repacking_strategy": "forward", 
+    "summarization_model": "facebook/bart-large-cnn", 
+    "generator_model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+    "temperature": 0.1, 
+    "max_tokens": 512, 
+    "template": "long_context_template",
+    "questions": ["Can I configure Tint?", "What is the use of universal guide?", "What are the steps to reset network?", "How do I set scheduled viewing time?", "How can I change Antenna type?", "How do I fix odd sound of speaker?", "Can I turn TV in Ambient Mode?"]
+  },
+  "finqa":
+  {
+   "vector_db": "qdrant", 
+    "embedding_model": "BAAI/llm-embedder", 
+    "reranking_model": "BAAI/bge-reranker-large", 
+    "repacking_strategy": "forward", 
+    "summarization_model": "facebook/bart-large-cnn", 
+    "generator_model": "qwen/qwen3-32b",
+    "temperature": 0.1, 
+    "max_tokens": 1024, 
+    "template": "long_CoT_context_template",
+    "questions": ["what is the rate of return in cadence design systems inc . of an investment from 2010 to 2011?","what is the ratio of the total american personnel to us airways personnel","what portion of total assets acquired of anios are intangible assets?","what is the five year total return on the goldman sachs group inc.?","what is the percentage change in the total carrying amount of goodwill from 2016 to 2017?","what is the net change in net revenue during 2015 for entergy corporation?","what was the 2015 total return for the peer group?","what was the profit margin of printing papers in 2005","what was the percent change in the aggregate net asset values of the direct lending collateral pools between 2007 and 2008?","what was the percentage cumulative total shareholder return on disca common stock for the five year period ended december 31 , 2014?","what was the percentage change in the cash dividends paid per common share from 2006 to 2007","what is the after-tax share-based compensation cost in 2010?","what was the average for other loans held in 2012 and 2011?","what is the percentage change in total financial liabilities at fair value in 2012?","what are the net revenues in investment management in 2016 , in billions?","was was the total amount spent on stock repurchases in december 2012?","what was the net change in tax positions in 2014","what portion of the total noncancelable future lease commitments are due in fiscal year of 2019?","in millions for 2012 and 2011 , what was the maximum tier 2 capital?","what portion of the total restricted units will vest in 2011?","what was the percent change in number of shares purchased by employees between 2010 and 2011","what was the percent of the total gains that was from the sales of land","what was the percentual decrease observed in the liabilities for accrued interest and penalties during 2012 and 2013?","what portion of the total estimated purchase price is paid in cash?","as a result of the sales of certain non-core towers and other assets what was the percent of the change in the recorded net losses from 2007 to 2008","what was the percentage rent increase between 2007 and 2008?","what was the percentage change in the the research and development costs from 2014 to 2015","what was the lowest effective tax rate in the three year period?","what was the percentage growth in the dividend yield from 2007 to 2008","in 2018 what was the percent of the cib markets net interest income as part of the managed interest income","what was the increase in the unrecognized tax benefits observed during 2007 and 2008 , in millions of dollars?","what is the growth rate in net sales from 2009 to 2010?","what was the minimum amount of foreign currency translation loss , in millions?","what are the average net unrealized investment gains for the period?","did abiomed outperform the nasdaq composite index?","in billions , what was the total for 2015 and 2014 relating to commitments to invest in funds managed by the firm?","what was the percentage change in net earnings from continuing operations from 2014 to 2015?","how many total shares were repurchase in the periods 11/01/04 2013 11/30/04 and \\n12/01/04 2013 12/31/04?","without employee severance costs in 2004 and 2005 , what would have been the increase in net income in millions?\\n\\n","what is the money pool activity use of operating cash flows as a percentage of receivables from the money pool in 2003?","what is the borrowing under the term loan facility as a percentage of the total contractual maturities of long-term debt obligations due subsequent to december 31 , 2016?","what is the total exposure to government related derivatives , in millions?","what is the sales growth rate from 2017 to 2018?","by what percentage did average borrowings decrease from 2016 to 2017?","what is the maximum depreciation rate that can be used for furniture fixtures and equipment?","what portion of the total 2015 restructuring programs is related to termination benefits?","what was the percentage change in the earnings from service operations increased from 2000 to 2001","in 2004 what was the percent of the change in the employee liability for employee separations","what portion of anios purchasing price is related to goodwill?","as of december 31 , 2010 what was the par value of the debt outstanding for the fixed rate notes due february 2014 compared to term loan due 2011?"] 
+  }
+  
+}
